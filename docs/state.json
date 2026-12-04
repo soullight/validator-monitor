@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-04T10:17:10.058601+00:00",
-  "checked_at_human": "2026-12-04 10:17 UTC",
+  "checked_at": "2026-12-04T11:17:18.261698+00:00",
+  "checked_at_human": "2026-12-04 11:17 UTC",
   "prices": {
     "eth_usd": null,
-    "lyx_usd": 0.202078
+    "lyx_usd": 0.2021
   },
   "monitoring_scope": "Current validators only; retired ETH history excluded from alerts and totals",
   "history_url": "history/retired-eth-20261118.json",
@@ -14,9 +14,9 @@
       "pubkey": "0xa2e5a4723655a8baf3411300d3ff3622903b6a7f79f85fc41193bd83f51afa284a2c8d055e2b0c54c7b46871a8f905cf",
       "identity_basis": "response_pubkey",
       "status": "active_ongoing",
-      "balance": 32.001632,
+      "balance": 32.001672,
       "balance_unit": "LYX",
-      "rewards": 0.001632,
+      "rewards": 0.001672,
       "value_usd": 6.47,
       "rewards_usd": 0.0,
       "slashed": false,
@@ -38,9 +38,9 @@
     "eth_count": 0,
     "lukso_count": 1,
     "eth_balance": 0.0,
-    "lyx_balance": 32.0016,
+    "lyx_balance": 32.0017,
     "eth_rewards": 0.0,
-    "lyx_rewards": 0.0016,
+    "lyx_rewards": 0.0017,
     "value_usd": 6.47,
     "rewards_usd": 0.0
   },
